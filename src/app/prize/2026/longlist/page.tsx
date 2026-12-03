@@ -19,6 +19,7 @@ export default function Longlist2026() {
         links={[
           { label: "About", href: "/prize/2026#about" },
           { label: "Key Dates", href: "/prize/2026#dates" },
+          { label: "Shortlist", href: "/prize/2026/shortlist" },
           { label: "2025 Winner", href: "/prize/2026#spotlight" },
           { label: "FAQ", href: "/prize/2026#faq" },
         ]}
@@ -32,12 +33,12 @@ export default function Longlist2026() {
         <FinalCta
           size="prize"
           topBorder
-          title="The Shortlist Is Coming"
-          description="The Witsprouts Project team is reviewing all nominations. The shortlist will be announced in due course."
-          primaryLabel="Back to the 2026 Edition →"
-          primaryHref="/prize/2026"
-          secondaryLabel="Questions? Email Us"
-          secondaryHref="mailto:prize@witsprouts.org"
+          title="The Shortlist Is Announced"
+          description="Four storytellers have been shortlisted for the 2nd edition of the Witsprouts Storytelling Prize."
+          primaryLabel="View the Shortlist →"
+          primaryHref="/prize/2026/shortlist"
+          secondaryLabel="Back to the 2026 Edition →"
+          secondaryHref="/prize/2026"
         />
       </main>
 
@@ -53,6 +54,7 @@ export default function Longlist2026() {
               { label: "About", href: "/prize/2026#about" },
               { label: "Key Dates", href: "/prize/2026#dates" },
               { label: "2026 Longlist", href: "/prize/2026/longlist" },
+              { label: "2026 Shortlist", href: "/prize/2026/shortlist" },
               { label: "FAQ", href: "/prize/2026#faq" },
             ],
           },

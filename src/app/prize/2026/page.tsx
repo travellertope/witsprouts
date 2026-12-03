@@ -30,6 +30,7 @@ export default function Prize2026() {
           { label: "About", href: "#about" },
           { label: "Key Dates", href: "#dates" },
           { label: "Longlist", href: "/prize/2026/longlist" },
+          { label: "Shortlist", href: "/prize/2026/shortlist" },
           { label: "2025 Winner", href: "#spotlight" },
           { label: "FAQ", href: "#faq" },
         ]}
@@ -47,25 +48,33 @@ export default function Prize2026() {
             { num: prize2026.closesLabel, label: "Nominations Closed" },
           ]}
         />
-        <section className="bg-teal text-paper py-[72px]" id="longlist">
+        <section className="bg-teal text-paper py-[72px]" id="shortlist">
           <div className="max-w-[1160px] mx-auto px-8 flex flex-col md:flex-row md:items-center md:justify-between gap-6">
             <div>
               <div className="text-[11px] tracking-[0.08em] uppercase font-bold text-ochre mb-2">
                 Now Live
               </div>
               <h2 className="text-[clamp(22px,2.8vw,30px)] font-bold leading-snug">
-                The 2026 Longlist Is Announced
+                The 2026 Shortlist Is Announced
               </h2>
               <p className="mt-2 text-[14.5px] text-white/65 max-w-[480px]">
-                Nine storytellers from across Nigeria and the diaspora, nominated for this edition of the prize.
+                Four storytellers have been shortlisted for the 2nd edition of the Witsprouts Storytelling Prize.
               </p>
             </div>
-            <a
-              href="/prize/2026/longlist"
-              className="flex-none inline-flex items-center gap-2 px-6 py-3 bg-ochre text-white text-[13.5px] font-bold tracking-[0.02em] hover:bg-ochre/90 transition-colors"
-            >
-              View the Longlist →
-            </a>
+            <div className="flex flex-col sm:flex-row gap-3 flex-none">
+              <a
+                href="/prize/2026/shortlist"
+                className="inline-flex items-center gap-2 px-6 py-3 bg-ochre text-white text-[13.5px] font-bold tracking-[0.02em] hover:bg-ochre/90 transition-colors"
+              >
+                View the Shortlist →
+              </a>
+              <a
+                href="/prize/2026/longlist"
+                className="inline-flex items-center gap-2 px-6 py-3 border border-white/30 text-white text-[13.5px] font-bold tracking-[0.02em] hover:bg-white/10 transition-colors"
+              >
+                View the Longlist →
+              </a>
+            </div>
           </div>
         </section>
 
@@ -84,12 +93,12 @@ export default function Prize2026() {
         <Faq />
         <FinalCta
           size="prize"
-          title="Nominations Have Closed"
-          description="Thank you to everyone who submitted a nomination. Nine storytellers have been longlisted — the shortlist follows in due course."
-          primaryLabel="View the Longlist →"
-          primaryHref="/prize/2026/longlist"
-          secondaryLabel="Questions? Email Us"
-          secondaryHref="mailto:prize@witsprouts.org"
+          title="The Shortlist Is Announced"
+          description="Four storytellers have been shortlisted for the 2nd edition of the Witsprouts Storytelling Prize."
+          primaryLabel="View the Shortlist →"
+          primaryHref="/prize/2026/shortlist"
+          secondaryLabel="View the Longlist →"
+          secondaryHref="/prize/2026/longlist"
         />
       </main>
 
@@ -103,6 +112,7 @@ export default function Prize2026() {
               { label: "About", href: "#about" },
               { label: "Key Dates", href: "#dates" },
               { label: "2026 Longlist", href: "/prize/2026/longlist" },
+              { label: "2026 Shortlist", href: "/prize/2026/shortlist" },
               { label: "FAQ", href: "#faq" },
             ],
           },

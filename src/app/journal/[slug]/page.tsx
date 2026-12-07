@@ -7,9 +7,14 @@ import { Footer } from "@/components/layout/Footer";
 import { Container } from "@/components/ui/Container";
 import { spotlights, getSpotlight, type SpotlightArticle } from "@/lib/content/spotlights";
 import { longlist2026 } from "@/lib/content/longlist2026";
+import { getSiteArticles, getArticle, type Article } from "@/lib/content/articles";
 
 export async function generateStaticParams() {
-  return spotlights.map((s) => ({ slug: s.slug }));
+  const spotlightSlugs = spotlights.map((s) => ({ slug: s.slug }));
+  const articleSlugs = getSiteArticles()
+    .filter((a) => !spotlights.some((s) => s.slug === a.slug))
+    .map((a) => ({ slug: a.slug }));
+  return [...spotlightSlugs, ...articleSlugs];
 }
 
 export async function generateMetadata({
@@ -18,10 +23,12 @@ export async function generateMetadata({
   params: Promise<{ slug: string }>;
 }): Promise<Metadata> {
   const { slug } = await params;
-  const article = getSpotlight(slug);
+  const spotlight = getSpotlight(slug);
+  const article = spotlight ?? getArticle(slug);
   if (!article) return {};
-  const nominee = longlist2026.find((n) => n.slug === article.finalistSlug);
-  const ogImage = nominee?.photo;
+  const ogImage = spotlight
+    ? longlist2026.find((n) => n.slug === spotlight.finalistSlug)?.photo
+    : (article as Article).thumbnail;
   return {
     title: article.title,
     description: article.excerpt,
@@ -79,15 +86,125 @@ function SeriesNav({
   );
 }
 
+function NewsArticlePage({ article }: { article: Article }) {
+  return (
+    <>
+      <Nav
+        links={[
+          { label: "About", href: "/about" },
+          { label: "What We Do", href: "/what-we-do" },
+          { label: "Get Involved", href: "/get-involved" },
+          { label: "Storytelling Prize", href: "/prize/2026" },
+        ]}
+        ctaLabel="2026 Shortlist →"
+        ctaHref="/prize/2026/shortlist"
+      />
+
+      <main className="flex-1">
+        {/* Hero */}
+        <header className="relative h-[380px] md:h-[440px] overflow-hidden">
+          <Image
+            src={article.thumbnail}
+            alt=""
+            fill
+            priority
+            sizes="100vw"
+            className="object-cover"
+          />
+          <div className="absolute inset-0 bg-teal/82" />
+          <Container className="relative z-10 h-full flex flex-col justify-end pb-14">
+            <p className="text-[12px] uppercase tracking-[0.08em] font-semibold text-white/55 mb-4">
+              {article.date}
+            </p>
+            <h1 className="text-[clamp(22px,3.2vw,40px)] font-bold text-white leading-snug max-w-[720px]">
+              {article.title}
+            </h1>
+          </Container>
+        </header>
+
+        {/* Body */}
+        <section className="py-16 md:py-20 bg-paper">
+          <Container>
+            <div className="max-w-[680px] mx-auto">
+              {article.excerpt && (
+                <p className="text-[17px] leading-relaxed text-ink-soft font-light mb-10 pb-10 border-b border-line">
+                  {article.excerpt}
+                </p>
+              )}
+              {article.body ? (
+                <div
+                  className="article-body"
+                  dangerouslySetInnerHTML={{ __html: article.body }}
+                />
+              ) : null}
+            </div>
+          </Container>
+        </section>
+
+        {/* Back */}
+        <div className="border-t border-line py-10 bg-mist">
+          <Container>
+            <Link
+              href="/journal"
+              className="text-[13px] font-semibold text-ink/50 hover:text-teal transition-colors"
+            >
+              ← Back to Journal
+            </Link>
+          </Container>
+        </div>
+      </main>
+
+      <Footer
+        topDivider
+        tagline="To foster a deeper engagement in African arts and culture."
+        columns={[
+          {
+            title: "Journal",
+            links: [
+              { label: "All Articles", href: "/journal" },
+              { label: "Shortlist Spotlights", href: "/journal?filter=shortlist-spotlight" },
+            ],
+          },
+          {
+            title: "2026 Prize",
+            links: [
+              { label: "2026 Edition", href: "/prize/2026" },
+              { label: "2026 Shortlist", href: "/prize/2026/shortlist" },
+              { label: "2026 Longlist", href: "/prize/2026/longlist" },
+            ],
+          },
+          {
+            title: "Witsprouts",
+            links: [
+              { label: "About", href: "/about" },
+              { label: "What We Do", href: "/what-we-do" },
+              { label: "Contact", href: "/contact" },
+            ],
+          },
+        ]}
+        bottomLeft="© 2026 The Witsprouts Project. All rights reserved."
+        bottomRight={<p className="text-xs text-white/45">witsprouts.org/journal</p>}
+      />
+    </>
+  );
+}
+
 export default async function JournalArticle({
   params,
 }: {
   params: Promise<{ slug: string }>;
 }) {
   const { slug } = await params;
-  const article = getSpotlight(slug);
-  if (!article) notFound();
+  const spotlight = getSpotlight(slug);
 
+  // Regular news/announcement article
+  if (!spotlight) {
+    const article = getArticle(slug);
+    if (!article) notFound();
+    return <NewsArticlePage article={article} />;
+  }
+
+  const article = spotlight;
   const nominee = longlist2026.find((n) => n.slug === article.finalistSlug);
   const photo = nominee?.photo ?? "";
   const name = nominee?.name ?? "";

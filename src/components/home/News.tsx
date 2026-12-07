@@ -11,7 +11,7 @@ export function News() {
           <h2 className="text-3xl md:text-5xl font-bold tracking-tighter text-teal">
             All The Latest
           </h2>
-          <a href="#" className="hidden md:block text-sm font-semibold tracking-widest uppercase text-ink/50 hover:text-ochre transition-colors">
+          <a href="/journal" className="hidden md:block text-sm font-semibold tracking-widest uppercase text-ink/50 hover:text-ochre transition-colors">
             Read Journal
           </a>
         </div>
@@ -34,7 +34,7 @@ export function News() {
               </div>
               <div className="flex-grow">
                 <p className="text-xs font-bold text-ochre uppercase tracking-widest mb-3">
-                  {i === 0 ? "Announcement" : i === 1 ? "News" : "Feature"}
+                  {item.category ?? (i === 0 ? "Announcement" : i === 1 ? "News" : "Feature")}
                 </p>
                 <h3 className="text-xl font-bold tracking-tight text-teal mb-4 leading-snug group-hover:text-ochre transition-colors">
                   {item.title}

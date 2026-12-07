@@ -50,6 +50,7 @@ export type NewsItem = {
   date: string;
   thumbnail: string;
   href: string;
+  category?: string;
 };
 
 export const news: NewsItem[] = [
@@ -58,24 +59,28 @@ export const news: NewsItem[] = [
     date: "Nov 20, 2026",
     thumbnail: "/images/prize-2026/longlist/oyin-osikoya.png",
     href: "/journal/shortlist-spotlight-oyin-osikoya",
+    category: "Shortlist Spotlight",
   },
   {
     title: 'Shortlist Spotlight: Nengi Adoki — “Every story is trying to restore something that was lost”',
     date: "Nov 13, 2026",
     thumbnail: "/images/prize-2026/longlist/nengi-adoki.jpg",
     href: "/journal/shortlist-spotlight-nengi-adoki",
+    category: "Shortlist Spotlight",
   },
   {
     title: 'Shortlist Spotlight: Dorcas Rotimi — “Spoken word is the last free space”',
     date: "Nov 6, 2026",
     thumbnail: "/images/prize-2026/longlist/dorcas-rotimi.jpg",
     href: "/journal/shortlist-spotlight-dorcas-rotimi",
+    category: "Shortlist Spotlight",
   },
   {
     title: 'Shortlist Spotlight: Agbeye Oburumu — “The poem has to survive the moment it was written for”',
     date: "Oct 30, 2026",
     thumbnail: "/images/prize-2026/longlist/agbeye-oburumu.jpg",
     href: "/journal/shortlist-spotlight-agbeye-oburumu",
+    category: "Shortlist Spotlight",
   },
   {
     title: "Witsprouts Opens Nominations For The 2nd Edition Of The Storytelling Prize",

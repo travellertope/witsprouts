@@ -38,12 +38,12 @@ export function PromoRow() {
         </span>
       </Link>
       <Link
-        href="/prize/2026"
+        href="/prize/2026/shortlist"
         className="group relative overflow-hidden text-paper p-10 min-h-[280px] flex flex-col justify-between"
       >
         <Image
           src="/images/prize/hero-prize.jpg"
-          alt="The Witsprouts Storytelling Prize 2026"
+          alt="The 2026 Witsprouts Storytelling Prize Shortlist"
           fill
           sizes="(min-width: 768px) 60vw, 100vw"
           className="object-cover transition-transform duration-500 group-hover:scale-105"
@@ -52,15 +52,14 @@ export function PromoRow() {
         <div className="absolute inset-0 hero-scrim-bottom" />
         <div className="relative">
           <div className="text-xs tracking-[0.08em] uppercase font-bold text-ochre">
-            2nd Edition · Nominations Closed
+            2026 Shortlist · Now Live
           </div>
           <h3 className="text-2xl font-bold mt-3 max-w-[420px]">
-            The Witsprouts Storytelling Prize 2026 — no theme, every form of
-            storytelling welcome.
+            Four storytellers shortlisted for the 2nd Witsprouts Storytelling Prize.
           </h3>
         </div>
         <span className="relative mt-5 text-[13px] tracking-[0.02em] font-semibold flex items-center gap-2">
-          View the 2026 Prize Edition <ArrowIcon />
+          Meet the Shortlisted Storytellers <ArrowIcon />
         </span>
       </Link>
     </div>

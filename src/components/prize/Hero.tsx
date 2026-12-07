@@ -6,12 +6,13 @@ export function Hero() {
   return (
     <header className="relative h-[460px] overflow-hidden">
       <Image
-        src="/images/prize/hero-prize.jpg"
-        alt="Storytelling performance"
+        src="/images/home/promo-culture.jpg"
+        alt="African cultural artefacts"
         fill
         priority
         sizes="100vw"
         className="object-cover"
+        style={{ objectPosition: "center 60%" }}
       />
       <div className="hero-scrim-center absolute inset-0" />
       <Container

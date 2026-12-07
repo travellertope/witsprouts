@@ -23,19 +23,18 @@ export function Hero() {
       <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent pointer-events-none" />
 
       {/* Hero content */}
-      <div className="relative z-10 pb-16 md:pb-24 pt-48">
+      <div className="relative z-10 pb-20 md:pb-28 pt-48 text-center">
         <Container>
-          <h1 className="text-[clamp(48px,7.5vw,106px)] leading-[0.93] font-bold tracking-tighter text-white max-w-[14ch]">
+          <h1 className="text-[clamp(38px,5.5vw,80px)] leading-[0.95] font-bold tracking-tighter text-white mx-auto">
             Where Culture
             <br />
-            Becomes{" "}
-            <span className="text-ochre" style={{ textShadow: "0 2px 24px rgba(0,0,0,0.85)" }}>Power.</span>
+            Becomes Power.
           </h1>
-          <p className="mt-7 text-[16px] md:text-[18px] text-white/82 max-w-[480px] leading-relaxed font-light">
+          <p className="mt-6 text-[15px] md:text-[17px] text-white/82 max-w-[420px] leading-relaxed font-light mx-auto">
             Building platforms, opportunities, and communities for
             Africa&apos;s creative generation.
           </p>
-          <div className="mt-10 flex flex-wrap gap-3">
+          <div className="mt-10 flex flex-wrap gap-3 justify-center">
             <Link
               href="/prize/2026"
               className="inline-flex items-center gap-2 px-7 py-3.5 bg-ochre text-white text-[13.5px] font-bold tracking-[0.02em] hover:bg-ochre/85 transition-colors"

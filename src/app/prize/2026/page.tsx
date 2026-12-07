@@ -43,9 +43,9 @@ export default function Prize2026() {
         <StatStrip
           size="prize"
           stats={[
+            { num: "4", label: "Shortlisted" },
+            { num: "10", label: "Longlisted" },
             { num: prize2026.purse, label: "Prize Purse" },
-            { num: prize2026.opensLabel, label: "Nominations Opened" },
-            { num: prize2026.closesLabel, label: "Nominations Closed" },
           ]}
         />
         <section className="bg-teal text-paper py-[72px]" id="shortlist">

@@ -5,7 +5,6 @@ import { PromoRow } from "@/components/home/PromoRow";
 import { WhatIs } from "@/components/home/WhatIs";
 import { Mission } from "@/components/home/Mission";
 import { Moments } from "@/components/home/Moments";
-import { News } from "@/components/home/News";
 import { Newsletter } from "@/components/home/Newsletter";
 
 export default function Home() {
@@ -28,7 +27,6 @@ export default function Home() {
         <WhatIs />
         <Mission />
         <Moments />
-        <News />
         <Newsletter />
       </main>
 

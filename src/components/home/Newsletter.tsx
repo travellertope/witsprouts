@@ -48,9 +48,13 @@ export function Newsletter() {
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="Instagram"
-                className="w-8 h-8 rounded-full border border-white/30 flex items-center justify-center text-xs hover:border-white/60 transition-colors"
+                className="w-9 h-9 rounded-full border border-white/30 flex items-center justify-center text-white/60 hover:border-white/70 hover:text-white transition-colors"
               >
-                IG
+                <svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                  <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                  <circle cx="12" cy="12" r="4"/>
+                  <circle cx="17.5" cy="6.5" r="0.5" fill="currentColor" stroke="none"/>
+                </svg>
               </a>
             </div>
           </div>

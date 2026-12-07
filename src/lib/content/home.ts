@@ -20,28 +20,33 @@ export type Moment = {
   title: string;
   meta: string;
   thumbnail: string;
+  href?: string;
 };
 
 export const moments: Moment[] = [
   {
-    title: "Rachel Ajisafe's Winning Performance — “Haunting Song of Promises”",
-    meta: "2025 Prize · Oct 2025",
-    thumbnail: "/images/home/moment-performance.jpg",
+    title: 'Shortlist Spotlight: Oyin Osikoya — “The truth can still live inside a story that is not literally true”',
+    meta: “Shortlist Spotlight · Nov 2026”,
+    thumbnail: “/images/prize-2026/longlist/oyin-osikoya.png”,
+    href: “/journal/shortlist-spotlight-oyin-osikoya”,
   },
   {
-    title: "Hill-Top Creative Arts Foundation Joins The 2025 Storytelling Prize",
-    meta: "2025 Prize · May 2025",
-    thumbnail: "/images/home/moment-hcaf.jpg",
+    title: 'Shortlist Spotlight: Nengi Adoki — “Every story is trying to restore something that was lost”',
+    meta: “Shortlist Spotlight · Nov 2026”,
+    thumbnail: “/images/prize-2026/longlist/nengi-adoki.jpg”,
+    href: “/journal/shortlist-spotlight-nengi-adoki”,
   },
   {
-    title: "Inside The 2025 Prize: Three Finalists, Two Rounds, One Winner",
-    meta: "2025 Prize · Oct 2025",
-    thumbnail: "/images/home/moment-finalists.jpg",
+    title: 'Shortlist Spotlight: Dorcas Rotimi — “Spoken word is the last free space”',
+    meta: “Shortlist Spotlight · Nov 2026”,
+    thumbnail: “/images/prize-2026/longlist/dorcas-rotimi.jpg”,
+    href: “/journal/shortlist-spotlight-dorcas-rotimi”,
   },
   {
-    title: "Nominations Open For The 2026 Storytelling Prize",
-    meta: "2026 Prize · Aug 2026",
-    thumbnail: "/images/home/moment-nominations.jpg",
+    title: 'Shortlist Spotlight: Agbeye Oburumu — “The poem has to survive the moment it was written for”',
+    meta: “Shortlist Spotlight · Oct 2026”,
+    thumbnail: “/images/prize-2026/longlist/agbeye-oburumu.jpg”,
+    href: “/journal/shortlist-spotlight-agbeye-oburumu”,
   },
 ];
 

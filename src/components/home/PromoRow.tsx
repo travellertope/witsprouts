@@ -28,7 +28,7 @@ export function PromoRow() {
         <div className="absolute inset-0 hero-scrim-bottom" />
         <div className=”relative”>
           <h3 className=”text-2xl font-bold max-w-[420px]”>
-            Rachel Ajisafe — “Haunting Song of Promises”
+            Rachel Ajisafe &mdash; {““”}Haunting Song of Promises{“””}
           </h3>
         </div>
         <span className="relative mt-5 text-[13px] tracking-[0.02em] font-semibold flex items-center gap-2">

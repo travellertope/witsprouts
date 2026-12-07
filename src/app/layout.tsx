@@ -41,7 +41,7 @@ const orgSchema = {
   "@type": "Organization",
   name: "The Witsprouts Project",
   url: BASE_URL,
-  logo: `${BASE_URL}/brand/logo-blue.png`,
+  logo: `${BASE_URL}/brand/logo-on-light.png`,
   sameAs: ["https://instagram.com/witsproutsorg"],
   description:
     "A cultural organisation building platforms, opportunities, and communities for Africa's creative generation.",

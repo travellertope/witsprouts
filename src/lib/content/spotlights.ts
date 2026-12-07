@@ -13,6 +13,7 @@ export type SpotlightArticle = {
   date: string;
   intro: string; // person-specific intro (may contain <em> tags)
   editorialPhoto?: string; // spotlight-specific portrait (overrides longlist headshot)
+  artworks?: { src: string; title: string }[]; // work samples shown after the Q&A
   qa: SpotlightQA[];
 };
 
@@ -27,6 +28,10 @@ export const spotlights: SpotlightArticle[] = [
     date: "7 December 2026",
     intro: "For Agbeye Oburumu, storytelling is an act of social responsibility—a way to interrogate power, preserve memory, and restore dignity to overlooked lives. Shaped early by his father's personal library and the biographies of Nigeria's founding figures, his work across poetry, spoken word, and prose treats language as an intellectual and moral instrument rather than mere entertainment. Here, he reflects on reciting Shakespeare in primary school, building campus literary communities, and his upcoming project on the quiet complexities of becoming.",
     editorialPhoto: "/images/prize-2026/spotlights/agbeye-oburumu.jpg",
+    artworks: [
+      { src: "/images/prize-2026/spotlights/agbeye-oburumu-artist.jpg", title: "Agbeye Oburumu with his work" },
+      { src: "/images/prize-2026/spotlights/agbeye-oburumu-with-paintings.jpg", title: "With paintings" },
+    ],
     qa: [
       {
         q: "When did you first realise you wanted to tell stories through your art, and what sparked your interest?",
@@ -153,6 +158,9 @@ export const spotlights: SpotlightArticle[] = [
     date: "7 December 2026",
     intro: "For Dorcas Rotimi, storytelling lives in the cadence of everyday conversation. Working primarily in spoken-word poetry, she draws on ordinary interactions and personal observations to capture emotions people often feel deeply yet struggle to articulate. Rather than forcing her writing into rigid structures or borrowed performance styles, she lets her pieces find their shape organically — leaving room for listeners to bring their own lives into the work. Here, she talks about trading early imitation for her natural voice, balancing creative momentum with daily responsibilities, and preparing her debut spoken-word single.",
     editorialPhoto: "/images/prize-2026/spotlights/dorcas-rotimi.jpg",
+    artworks: [
+      { src: "/images/prize-2026/spotlights/dorcas-rotimi-performing.jpg", title: "Performing live at the Port Harcourt Poetry Festival" },
+    ],
     qa: [
       {
         q: "When did you first realise you wanted to tell stories through your art, and what sparked your interest?",
@@ -387,6 +395,12 @@ export const spotlights: SpotlightArticle[] = [
     discipline: "Visual Art & Illustration",
     date: "7 December 2026",
     intro: "For Oyin Osikoya, art begins where words fall short. Sparked by a single painting she encountered during the pandemic, her visual practice explores the quiet, often unspoken realities of mental health, heartbreak, body image, and societal expectation. Working spontaneously — sometimes bringing a 1 a.m. idea straight to life — and documenting her growth openly online, she creates work designed to cultivate empathy and remind viewers they are not alone. Here, she reflects on her mother's unwavering support, overcoming self-doubt, and preparing for her first solo exhibition in 2027.",
+    artworks: [
+      { src: "/images/prize-2026/spotlights/oyin-osikoya/end-child-marriage.jpg", title: "End Child Marriage" },
+      { src: "/images/prize-2026/spotlights/oyin-osikoya/african-hair.jpg", title: "African Hair Belongs in African Schools" },
+      { src: "/images/prize-2026/spotlights/oyin-osikoya/i-knew-better.jpg", title: "I Knew Better, Yet Here I Am" },
+      { src: "/images/prize-2026/spotlights/oyin-osikoya/graduation-day.jpg", title: "It's Graduation Day" },
+    ],
     qa: [
       {
         q: "When did you first realise you wanted to tell stories through your art, and what sparked your interest?",

@@ -27,7 +27,7 @@ export async function generateMetadata({
   const article = spotlight ?? getArticle(slug);
   if (!article) return {};
   const ogImage = spotlight
-    ? longlist2026.find((n) => n.slug === spotlight.finalistSlug)?.photo
+    ? (spotlight.editorialPhoto ?? longlist2026.find((n) => n.slug === spotlight.finalistSlug)?.photo)
     : (article as Article).thumbnail;
   return {
     title: article.title,
@@ -206,7 +206,7 @@ export default async function JournalArticle({
 
   const article = spotlight;
   const nominee = longlist2026.find((n) => n.slug === article.finalistSlug);
-  const photo = nominee?.photo ?? "";
+  const photo = article.editorialPhoto ?? nominee?.photo ?? "";
   const name = nominee?.name ?? "";
   const role = nominee?.role ?? "";
 

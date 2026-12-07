@@ -12,6 +12,7 @@ export type SpotlightArticle = {
   discipline: string;
   date: string;
   intro: string; // person-specific intro (may contain <em> tags)
+  editorialPhoto?: string; // spotlight-specific portrait (overrides longlist headshot)
   qa: SpotlightQA[];
 };
 
@@ -25,6 +26,7 @@ export const spotlights: SpotlightArticle[] = [
     discipline: "Poetry, Spoken Word & Prose",
     date: "7 December 2026",
     intro: "For Agbeye Oburumu, storytelling is an act of social responsibility—a way to interrogate power, preserve memory, and restore dignity to overlooked lives. Shaped early by his father's personal library and the biographies of Nigeria's founding figures, his work across poetry, spoken word, and prose treats language as an intellectual and moral instrument rather than mere entertainment. Here, he reflects on reciting Shakespeare in primary school, building campus literary communities, and his upcoming project on the quiet complexities of becoming.",
+    editorialPhoto: "/images/prize-2026/spotlights/agbeye-oburumu.jpg",
     qa: [
       {
         q: "When did you first realise you wanted to tell stories through your art, and what sparked your interest?",
@@ -150,6 +152,7 @@ export const spotlights: SpotlightArticle[] = [
     discipline: "Spoken-Word Poetry",
     date: "7 December 2026",
     intro: "For Dorcas Rotimi, storytelling lives in the cadence of everyday conversation. Working primarily in spoken-word poetry, she draws on ordinary interactions and personal observations to capture emotions people often feel deeply yet struggle to articulate. Rather than forcing her writing into rigid structures or borrowed performance styles, she lets her pieces find their shape organically — leaving room for listeners to bring their own lives into the work. Here, she talks about trading early imitation for her natural voice, balancing creative momentum with daily responsibilities, and preparing her debut spoken-word single.",
+    editorialPhoto: "/images/prize-2026/spotlights/dorcas-rotimi.jpg",
     qa: [
       {
         q: "When did you first realise you wanted to tell stories through your art, and what sparked your interest?",
@@ -259,7 +262,7 @@ export const spotlights: SpotlightArticle[] = [
         q: "When did you first realise you wanted to tell stories through your art, and what sparked your interest?",
         a: [
           "I've told stories for as long as I can remember. As a quiet toddler who didn't use many words, I told them through song. As a teenager and young adult, I told them through dance. Music and movement didn't require me to speak much, and for a long time my art lived in the unsaid.",
-          "That changed when I decided to pursue my creativity with intention. At 19, I wrote my first creative piece at university, <em>Sync Afrique</em>, a stage show I created, wrote, choreographed and publicised. Two hundred people paid for seats at the first one. By the fifth year, it drew 1,500.",
+          "That changed when I decided to pursue my creativity with intention. At 19, I wrote my first creative piece at university, <em>Sync Afrique</em>, a stage show I created, wrote, choreographed and publicised. 200 people paid for seats at the first one. By the fifth year, it drew 1,500.",
           "I went on to study performing arts at Sheridan College, and that is where something shifted. My late teacher told me that what I had could not be taught. He told me to stop playing around and get to acting. I carried that with me, without ever letting go of my interests in technology and communications. I decided to hold space for all three, and I have done so ever since.",
           "So there was no single defining moment. I have always been a storyteller, and I still am.",
         ],
@@ -277,7 +280,7 @@ export const spotlights: SpotlightArticle[] = [
         a: [
           "I've created work for many platforms: the stage, the screen, podcasts and live conversations. Most of it starts with, and is shaped by, lived experience.",
           "<em>The Most Toasted Girl</em>, for instance, was born out of my own life in Lagos as a young, single woman trying to make it there, having been born in Port Harcourt. I also paid attention to the stories other women shared with me along the way, and each episode drew on their experiences as well as mine.",
-          "<em>The AI Africa Wants</em>, a live conversation series now being developed into a podcast, grew out of the digital divide I saw while working in tech, training software developers. So many digital solutions were created elsewhere and positioned Africans as consumers rather than builders. They often weren't native to African environments and didn't consider what access and problem-solving look like from an African perspective. <em>The AI Africa Wants</em> encourages Africans to think and build together in ways that are native to us.",
+          "<em>The AI Africa Wants</em>, a live conversation series now being developed into a podcast, grew out of the digital divide I saw while working in tech, training software developers. So many digital solutions were created elsewhere and positioned Africans as consumers rather than builders. They often weren't native to African environments and didn't consider what access and problem solving look like from an African perspective. <em>The AI Africa Wants</em> encourages Africans to think and build together in ways that are native to us.",
           "As an actor, I'm drawn to the same thing: stories that centre the African female perspective.",
         ],
       },
@@ -362,7 +365,7 @@ export const spotlights: SpotlightArticle[] = [
         q: "What are you working on next, and what are you most excited about for the future?",
         a: [
           "I'm currently working on a live version of <em>The Most Toasted Girl</em> for February: an interactive play where audiences can meet her in person. I'm really excited that its earnings could fund a third season of the show.",
-          "I'm also building out <em>The AI Africa Wants</em> into a resource where any African thinking about building in a technologically advanced world can quickly find everything they need to thrive in today's digital landscape.",
+          "I'm also building out <em>The AI Africa Wants</em> into a resource where any African thinking about building in a technologically advanced world can quickly find everything they need to thrive in today's digital world.",
         ],
       },
       {

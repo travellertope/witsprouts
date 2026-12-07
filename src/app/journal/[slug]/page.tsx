@@ -27,7 +27,7 @@ export async function generateMetadata({
   const article = spotlight ?? getArticle(slug);
   if (!article) return {};
   const ogImage = spotlight
-    ? longlist2026.find((n) => n.slug === spotlight.finalistSlug)?.photo
+    ? (spotlight.editorialPhoto ?? longlist2026.find((n) => n.slug === spotlight.finalistSlug)?.photo)
     : (article as Article).thumbnail;
   return {
     title: article.title,
@@ -206,7 +206,7 @@ export default async function JournalArticle({
 
   const article = spotlight;
   const nominee = longlist2026.find((n) => n.slug === article.finalistSlug);
-  const photo = nominee?.photo ?? "";
+  const photo = article.editorialPhoto ?? nominee?.photo ?? "";
   const name = nominee?.name ?? "";
   const role = nominee?.role ?? "";
 
@@ -313,6 +313,21 @@ export default async function JournalArticle({
 
                 <hr className="border-line mb-10" />
 
+                {/* Inline editorial photo */}
+                {article.editorialPhoto && (
+                  <div className="mb-12">
+                    <div className="relative overflow-hidden bg-mist" style={{ aspectRatio: "3/4" }}>
+                      <Image
+                        src={article.editorialPhoto}
+                        alt={name}
+                        fill
+                        sizes="(min-width: 1024px) 560px, 100vw"
+                        className="object-cover object-top"
+                      />
+                    </div>
+                  </div>
+                )}
+
                 {/* Q & A */}
                 <div>
                   {article.qa.map((item, i) => (
@@ -335,6 +350,39 @@ export default async function JournalArticle({
                     </div>
                   ))}
                 </div>
+
+                {/* Selected Work — artworks / in-action photos */}
+                {article.artworks && article.artworks.length > 0 && (
+                  <div className="mt-16 pt-16 border-t border-line">
+                    <h2 className="text-[13px] font-bold tracking-[0.08em] uppercase text-ink-soft mb-8">
+                      Selected Work
+                    </h2>
+                    <div className={article.artworks.length === 1
+                      ? "space-y-5"
+                      : "grid grid-cols-2 gap-5"}>
+                      {article.artworks.map((work, i) => (
+                        <div key={i}>
+                          <div className={`relative overflow-hidden bg-mist ${
+                            article.artworks!.length === 1 ? "aspect-[16/9]" : "aspect-[3/4]"
+                          }`}>
+                            <Image
+                              src={work.src}
+                              alt={work.title}
+                              fill
+                              sizes={article.artworks!.length === 1
+                                ? "(min-width: 1024px) 560px, 100vw"
+                                : "(min-width: 1024px) 280px, 45vw"}
+                              className="object-cover object-center"
+                            />
+                          </div>
+                          <p className="mt-2.5 text-[12px] text-ink-soft leading-snug">
+                            {work.title}
+                          </p>
+                        </div>
+                      ))}
+                    </div>
+                  </div>
+                )}
               </article>
             </div>
           </Container>

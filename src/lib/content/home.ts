@@ -54,25 +54,25 @@ export type NewsItem = {
 
 export const news: NewsItem[] = [
   {
-    title: "Shortlist Spotlight: Oyin Osikoya — "The truth can still live inside a story that is not literally true"",
+    title: 'Shortlist Spotlight: Oyin Osikoya — “The truth can still live inside a story that is not literally true”',
     date: "Nov 20, 2026",
     thumbnail: "/images/prize-2026/longlist/oyin-osikoya.png",
     href: "/journal/shortlist-spotlight-oyin-osikoya",
   },
   {
-    title: "Shortlist Spotlight: Nengi Adoki — "Every story is trying to restore something that was lost"",
+    title: 'Shortlist Spotlight: Nengi Adoki — “Every story is trying to restore something that was lost”',
     date: "Nov 13, 2026",
     thumbnail: "/images/prize-2026/longlist/nengi-adoki.jpg",
     href: "/journal/shortlist-spotlight-nengi-adoki",
   },
   {
-    title: "Shortlist Spotlight: Dorcas Rotimi — "Spoken word is the last free space"",
+    title: 'Shortlist Spotlight: Dorcas Rotimi — “Spoken word is the last free space”',
     date: "Nov 6, 2026",
     thumbnail: "/images/prize-2026/longlist/dorcas-rotimi.jpg",
     href: "/journal/shortlist-spotlight-dorcas-rotimi",
   },
   {
-    title: "Shortlist Spotlight: Agbeye Oburumu — "The poem has to survive the moment it was written for"",
+    title: 'Shortlist Spotlight: Agbeye Oburumu — “The poem has to survive the moment it was written for”',
     date: "Oct 30, 2026",
     thumbnail: "/images/prize-2026/longlist/agbeye-oburumu.jpg",
     href: "/journal/shortlist-spotlight-agbeye-oburumu",

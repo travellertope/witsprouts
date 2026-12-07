@@ -3,8 +3,8 @@ import { longlist2026, type Nominee } from "./longlist2026";
 const shortlistSlugs = [
   "agbeye-oburumu",
   "dorcas-rotimi",
-  "oyin-osikoya",
   "nengi-adoki",
+  "oyin-osikoya",
 ];
 
 export type { Nominee };

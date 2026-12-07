@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import Image from "next/image";
+import Link from "next/link";
 import { Container } from "@/components/ui/Container";
 import { shortlist2026, type Nominee } from "@/lib/content/shortlist2026";
 
@@ -47,6 +48,12 @@ function ShortlistCard({ nominee }: { nominee: Nominee }) {
             {expanded ? "Read less ↑" : "Read more ↓"}
           </button>
         )}
+        <Link
+          href={`/journal/shortlist-spotlight-${nominee.slug}`}
+          className="mt-5 self-start inline-flex items-center gap-1.5 px-4 py-2 bg-teal text-paper text-[12px] font-bold tracking-[0.03em] hover:bg-teal/85 transition-colors"
+        >
+          Read interview →
+        </Link>
       </div>
     </article>
   );

@@ -12,11 +12,12 @@ export function WhatIs() {
           <div className="order-2 lg:order-1 relative h-[60vh] lg:h-[80vh] w-full">
             <div className="relative w-full h-full">
               <Image
-                src="/images/home/what-community.jpg"
-                alt="Community arts gathering"
+                src="/images/home/whatis-bg.jpg"
+                alt="People engaging with art at an exhibition"
                 fill
                 sizes="(min-width: 1024px) 50vw, 100vw"
                 className="object-cover"
+                style={{ objectPosition: "65% center" }}
               />
             </div>
             <div className="absolute -bottom-6 -right-6 w-32 h-32 bg-ochre -z-10 hidden md:block" />
@@ -25,7 +26,7 @@ export function WhatIs() {
           {/* Text */}
           <div className="order-1 lg:order-2 flex flex-col justify-center">
             <h2 className="text-4xl md:text-6xl font-bold tracking-tighter text-teal mb-10 leading-tight">
-              What is The<br />Witsprouts Project?
+              What We Do
             </h2>
             <div className="space-y-6 text-lg text-ink/75 leading-relaxed font-light">
               <p>
@@ -36,9 +37,9 @@ export function WhatIs() {
                 real, lasting resilience.
               </p>
               <p>
-                Starting from a base in Lagos and Abuja, we&apos;re building a
-                model that can travel — first across Nigeria, then across West
-                Africa, and outward to the wider African diaspora.
+                We&apos;re building a model that can travel — first across
+                Nigeria, then across West Africa, and outward to the wider
+                African diaspora.
               </p>
             </div>
             <div className="mt-12">

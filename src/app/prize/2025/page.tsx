@@ -13,6 +13,9 @@ import { stats } from "@/lib/content/prize2025";
 
 export const metadata: Metadata = {
   title: "2025 Archive — The Witsprouts Storytelling Prize",
+  description:
+    "The inaugural 2025 edition of the Witsprouts Storytelling Prize. Shortlist, winner, and highlights from the first year.",
+  openGraph: { url: "https://witsprouts.org/prize/2025" },
 };
 
 export default function Prize2025() {

@@ -4,7 +4,8 @@ import Link from "next/link";
 import { Nav } from "@/components/layout/Nav";
 import { Footer } from "@/components/layout/Footer";
 import { Container } from "@/components/ui/Container";
-import { getSiteArticles, getArticles } from "@/lib/content/articles";
+import { JournalGrid } from "@/components/journal/JournalGrid";
+import { getArticles } from "@/lib/content/articles";
 import { spotlights } from "@/lib/content/spotlights";
 import { longlist2026 } from "@/lib/content/longlist2026";
 
@@ -15,9 +16,7 @@ export const metadata: Metadata = {
 };
 
 export default function JournalIndex() {
-  const siteArticles = getSiteArticles();
-  const featured = siteArticles[0];
-  const rest = siteArticles.slice(1);
+  const all = getArticles();
 
   return (
     <>
@@ -59,63 +58,7 @@ export default function JournalIndex() {
         {/* ── Article grid ── */}
         <section className="py-20 md:py-28 bg-paper">
           <Container>
-            {/* Featured first article */}
-            {featured && (
-              <Link
-                href={featured.href}
-                className="group grid grid-cols-1 lg:grid-cols-2 gap-0 border border-line mb-10 overflow-hidden"
-              >
-                <div className="relative aspect-[4/3] lg:aspect-auto overflow-hidden bg-mist">
-                  <Image
-                    src={featured.thumbnail}
-                    alt={featured.title}
-                    fill
-                    sizes="(min-width: 1024px) 50vw, 100vw"
-                    className="object-cover object-top group-hover:scale-105 transition-transform duration-700 ease-out"
-                  />
-                </div>
-                <div className="flex flex-col justify-center p-8 md:p-12 bg-paper">
-                  <h2 className="text-[22px] md:text-[26px] font-bold leading-snug text-teal group-hover:text-ochre transition-colors">
-                    {featured.title}
-                  </h2>
-                  <p className="mt-4 text-[14.5px] leading-relaxed text-ink-soft">
-                    {featured.excerpt}
-                  </p>
-                  <p className="mt-6 pt-5 border-t border-line text-[12px] text-ink-soft">
-                    {featured.date}
-                  </p>
-                </div>
-              </Link>
-            )}
-
-            {/* Remaining articles */}
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-              {rest.map((article) => (
-                <Link
-                  key={article.slug}
-                  href={article.href}
-                  className="group border border-line flex flex-col overflow-hidden"
-                >
-                  <div className="relative aspect-[4/3] overflow-hidden bg-mist">
-                    <Image
-                      src={article.thumbnail}
-                      alt={article.title}
-                      fill
-                      sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
-                      className="object-cover object-top group-hover:scale-105 transition-transform duration-700 ease-out"
-                    />
-                  </div>
-                  <div className="flex flex-col flex-1 p-6">
-                    <h2 className="text-[17px] font-bold leading-snug text-teal group-hover:text-ochre transition-colors flex-1">
-                      {article.title}
-                    </h2>
-                    <p className="mt-5 pt-4 border-t border-line text-[12px] text-ink-soft">
-                      {article.date}
-                    </p>
-                  </div>
-                </Link>
-              ))}
-            </div>
+            <JournalGrid articles={all} />
           </Container>
         </section>
       </main>

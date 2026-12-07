@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import { Nav } from "@/components/layout/Nav";
 import { Footer } from "@/components/layout/Footer";
 import { Hero } from "@/components/home/Hero";
@@ -6,6 +7,19 @@ import { WhatIs } from "@/components/home/WhatIs";
 import { Mission } from "@/components/home/Mission";
 import { Moments } from "@/components/home/Moments";
 import { Newsletter } from "@/components/home/Newsletter";
+
+export const metadata: Metadata = {
+  title: "The Witsprouts Project — Where Culture Becomes Power",
+  description:
+    "Building platforms, opportunities, and communities for Africa's creative generation. Home of the Witsprouts Storytelling Prize.",
+  openGraph: {
+    title: "The Witsprouts Project — Where Culture Becomes Power",
+    description:
+      "Building platforms, opportunities, and communities for Africa's creative generation.",
+    url: "https://witsprouts.org",
+    images: [{ url: "/images/home/hero-bg.jpg", width: 1200, height: 630 }],
+  },
+};
 
 export default function Home() {
   return (

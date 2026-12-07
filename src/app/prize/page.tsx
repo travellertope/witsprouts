@@ -9,6 +9,12 @@ import { Archive } from "@/components/prize-hub/Archive";
 
 export const metadata: Metadata = {
   title: "The Witsprouts Storytelling Prize",
+  description:
+    "The Witsprouts Storytelling Prize celebrates storytellers doing the work of making stories matter — across Africa and the diaspora.",
+  openGraph: {
+    url: "https://witsprouts.org/prize",
+    images: [{ url: "/images/home/promo-culture.jpg", width: 1200, height: 630 }],
+  },
 };
 
 export default function PrizeHub() {

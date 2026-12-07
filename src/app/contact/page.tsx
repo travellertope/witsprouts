@@ -7,6 +7,9 @@ import { ContactForm } from "@/components/contact/ContactForm";
 
 export const metadata: Metadata = {
   title: "Contact",
+  description:
+    "Get in touch with The Witsprouts Project — partnerships, press, the Storytelling Prize, or general enquiries.",
+  openGraph: { url: "https://witsprouts.org/contact" },
 };
 
 export default function Contact() {

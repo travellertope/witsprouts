@@ -20,6 +20,8 @@ export async function generateMetadata({
   const { slug } = await params;
   const article = getSpotlight(slug);
   if (!article) return {};
+  const nominee = longlist2026.find((n) => n.slug === article.finalistSlug);
+  const ogImage = nominee?.photo;
   return {
     title: article.title,
     description: article.excerpt,
@@ -28,15 +30,15 @@ export async function generateMetadata({
       description: article.excerpt,
       url: `https://witsprouts.org/journal/${slug}`,
       type: "article",
-      images: article.thumbnail
-        ? [{ url: article.thumbnail, width: 1200, height: 630, alt: article.title }]
+      images: ogImage
+        ? [{ url: ogImage, width: 1200, height: 630, alt: article.title }]
         : undefined,
     },
     twitter: {
       card: "summary_large_image",
       title: article.title,
       description: article.excerpt,
-      images: article.thumbnail ? [article.thumbnail] : undefined,
+      images: ogImage ? [ogImage] : undefined,
     },
   };
 }

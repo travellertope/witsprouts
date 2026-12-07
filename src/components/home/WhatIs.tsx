@@ -12,11 +12,12 @@ export function WhatIs() {
           <div className="order-2 lg:order-1 relative h-[60vh] lg:h-[80vh] w-full">
             <div className="relative w-full h-full">
               <Image
-                src="/images/home/what-community.jpg"
-                alt="Community arts gathering"
+                src="/images/home/whatis-bg.jpg"
+                alt="People engaging with art at an exhibition"
                 fill
                 sizes="(min-width: 1024px) 50vw, 100vw"
                 className="object-cover"
+                style={{ objectPosition: "65% center" }}
               />
             </div>
             <div className="absolute -bottom-6 -right-6 w-32 h-32 bg-ochre -z-10 hidden md:block" />

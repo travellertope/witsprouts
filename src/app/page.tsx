@@ -10,19 +10,23 @@ import { Newsletter } from "@/components/home/Newsletter";
 export default function Home() {
   return (
     <>
-      <Nav
-        links={[
-          { label: "About", href: "/about" },
-          { label: "What We Do", href: "/what-we-do" },
-          { label: "Get Involved", href: "/get-involved" },
-          { label: "Contact", href: "/contact" },
-        ]}
-        ctaLabel="Storytelling Prize"
-        ctaHref="/prize/2026"
-      />
+      {/* Hero with overlaid nav */}
+      <div className="relative">
+        <Nav
+          overlay
+          links={[
+            { label: "About", href: "/about" },
+            { label: "What We Do", href: "/what-we-do" },
+            { label: "Get Involved", href: "/get-involved" },
+            { label: "Contact", href: "/contact" },
+          ]}
+          ctaLabel="Storytelling Prize"
+          ctaHref="/prize/2026"
+        />
+        <Hero />
+      </div>
 
       <main className="flex-1">
-        <Hero />
         <PromoRow />
         <WhatIs />
         <Mission />

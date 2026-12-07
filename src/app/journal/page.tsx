@@ -46,13 +46,10 @@ export default function JournalIndex() {
           />
           <div className="absolute inset-0 bg-teal/85" />
           <Container className="relative z-10">
-            <p className="text-[11px] font-bold tracking-[0.09em] uppercase text-ochre mb-4">
-              Witsprouts Journal
-            </p>
             <h1 className="text-[clamp(36px,5vw,64px)] font-bold leading-[1.05] tracking-tight max-w-[700px]">
               Stories, Interviews &amp; Ideas
             </h1>
-            <p className="mt-5 text-[16px] text-white/65 max-w-[480px] leading-relaxed">
+            <p className="mt-5 text-[16px] text-white/82 max-w-[480px] leading-relaxed">
               Conversations with African storytellers, writers, artists and
               creatives shaping the culture of today and tomorrow.
             </p>
@@ -78,9 +75,6 @@ export default function JournalIndex() {
                   />
                 </div>
                 <div className="flex flex-col justify-center p-8 md:p-12 bg-paper">
-                  <p className="text-[11px] font-bold tracking-[0.09em] uppercase text-ochre mb-3">
-                    {featured.kicker}
-                  </p>
                   <h2 className="text-[22px] md:text-[26px] font-bold leading-snug text-teal group-hover:text-ochre transition-colors">
                     {featured.title}
                   </h2>
@@ -112,9 +106,6 @@ export default function JournalIndex() {
                     />
                   </div>
                   <div className="flex flex-col flex-1 p-6">
-                    <p className="text-[11px] font-bold tracking-[0.09em] uppercase text-ochre mb-2">
-                      {article.kicker}
-                    </p>
                     <h2 className="text-[17px] font-bold leading-snug text-teal group-hover:text-ochre transition-colors flex-1">
                       {article.title}
                     </h2>

@@ -26,11 +26,8 @@ export function PromoRow() {
         />
         <div className="absolute inset-0 bg-black/55" />
         <div className="absolute inset-0 hero-scrim-bottom" />
-        <div className="relative">
-          <div className="text-xs tracking-[0.08em] uppercase font-bold text-ochre">
-            2025 Winner
-          </div>
-          <h3 className="text-2xl font-bold mt-3 max-w-[420px]">
+        <div className=”relative”>
+          <h3 className=”text-2xl font-bold max-w-[420px]”>
             Rachel Ajisafe — “Haunting Song of Promises”
           </h3>
         </div>
@@ -52,10 +49,7 @@ export function PromoRow() {
         <div className="absolute inset-0 bg-black/55" />
         <div className="absolute inset-0 hero-scrim-bottom" />
         <div className="relative">
-          <div className="text-xs tracking-[0.08em] uppercase font-bold text-ochre">
-            2026 Shortlist · Now Live
-          </div>
-          <h3 className="text-2xl font-bold mt-3 max-w-[420px]">
+          <h3 className="text-2xl font-bold max-w-[420px]">
             Four storytellers shortlisted for the 2nd Witsprouts Storytelling Prize.
           </h3>
         </div>

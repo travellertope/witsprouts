@@ -137,6 +137,18 @@ body {
   100% { transform: translateY(100%); }
 }
 
+/* Article body — styles HTML content parsed from journal MD files */
+.article-body p { margin-top: 1.4rem; line-height: 1.8; color: var(--ink); font-size: 1.0625rem; }
+.article-body p:first-child { margin-top: 0; }
+.article-body h3 { font-size: 1.0625rem; font-weight: 700; letter-spacing: -0.01em; color: var(--ink); margin-top: 2.25rem; margin-bottom: 0.6rem; }
+.article-body ul { margin-top: 1.1rem; padding-left: 1.4rem; list-style-type: disc; }
+.article-body li { margin-top: 0.55rem; line-height: 1.7; color: var(--ink); font-size: 1rem; }
+.article-body blockquote { border-left: 3px solid var(--teal); padding: 0.5rem 0 0.5rem 1.25rem; margin: 2rem 0; }
+.article-body blockquote p { color: var(--ink-soft); font-style: italic; font-size: 1rem; }
+.article-body strong { font-weight: 700; }
+.article-body em { font-style: italic; }
+.article-body a { color: var(--ochre); text-decoration: underline; text-underline-offset: 3px; }
+
 /* Moments carousel scrollbar */
 .moments-scroller {
   scrollbar-width: thin;

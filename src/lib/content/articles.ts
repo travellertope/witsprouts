@@ -23,6 +23,7 @@ export type Article = {
   href: string;       // /journal/[slug] for site articles; external URL or "#" otherwise
   series?: string;    // groups related articles, e.g. "shortlist-spotlight-2026"
   tags?: string[];
+  body?: string;      // HTML body content parsed from below the frontmatter
 };
 
 // ── Frontmatter parser ────────────────────────────────────────────────────────
@@ -54,6 +55,8 @@ function readArticlesFromDisk(): Article[] {
     .map((file) => {
       const source = fs.readFileSync(path.join(dir, file), "utf8");
       const fm = parseFrontmatter(source);
+      const bodyMatch = source.match(/^---\n[\s\S]*?\n---\n([\s\S]*)$/);
+      const body = bodyMatch?.[1]?.trim() || undefined;
       return {
         slug: fm.slug ?? "",
         title: fm.title ?? "",
@@ -66,6 +69,7 @@ function readArticlesFromDisk(): Article[] {
         href: fm.href ?? "#",
         series: fm.series || undefined,
         tags: fm.tags ? fm.tags.split(",").map((t) => t.trim()) : undefined,
+        body,
       } satisfies Article;
     });
 }
@@ -96,4 +100,8 @@ export function getLatestArticles(limit = 4): Article[] {
 
 export function getSiteArticles(): Article[] {
   return getArticles().filter((a) => a.slug !== "");
+}
+
+export function getArticle(slug: string): Article | undefined {
+  return getArticles().find((a) => a.slug === slug);
 }

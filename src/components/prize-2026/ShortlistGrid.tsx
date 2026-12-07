@@ -9,8 +9,6 @@ import { shortlist2026, type Nominee } from "@/lib/content/shortlist2026";
 function ShortlistCard({ nominee }: { nominee: Nominee }) {
   const [expanded, setExpanded] = useState(false);
   const paragraphs = nominee.bio.split("\n\n");
-  const preview = paragraphs[0];
-  const hasMore = paragraphs.length > 1;
 
   return (
     <article className="border border-line flex flex-col">
@@ -30,24 +28,21 @@ function ShortlistCard({ nominee }: { nominee: Nominee }) {
         <h2 className="text-[19px] font-bold leading-snug">{nominee.name}</h2>
         <p className="text-[13px] text-ink-soft mt-0.5 mb-4">{nominee.role}</p>
         <div className="text-[13.5px] leading-relaxed text-ink-soft flex-1">
-          <p>{preview}</p>
-          {hasMore && expanded && (
-            <div className="mt-3 space-y-3">
-              {paragraphs.slice(1).map((p, i) => (
-                <p key={i}>{p}</p>
-              ))}
+          {expanded ? (
+            <div className="space-y-3">
+              {paragraphs.map((p, i) => <p key={i}>{p}</p>)}
             </div>
+          ) : (
+            <p className="line-clamp-3">{nominee.bio.replace(/\n\n/g, " ")}</p>
           )}
         </div>
-        {hasMore && (
-          <button
-            type="button"
-            onClick={() => setExpanded((v) => !v)}
-            className="mt-4 self-start text-[12px] tracking-[0.03em] font-bold text-ochre hover:underline"
-          >
-            {expanded ? "Read less ↑" : "Read more ↓"}
-          </button>
-        )}
+        <button
+          type="button"
+          onClick={() => setExpanded((v) => !v)}
+          className="mt-4 self-start text-[12px] tracking-[0.03em] font-bold text-ochre hover:underline"
+        >
+          {expanded ? "Read less ↑" : "Read more ↓"}
+        </button>
         <Link
           href={`/journal/shortlist-spotlight-${nominee.slug}`}
           className="mt-5 self-start inline-flex items-center gap-1.5 px-4 py-2 bg-teal text-paper text-[12px] font-bold tracking-[0.03em] hover:bg-teal/85 transition-colors"

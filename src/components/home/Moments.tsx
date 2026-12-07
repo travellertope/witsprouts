@@ -34,9 +34,6 @@ export function Moments() {
                     className="object-cover object-top opacity-80 group-hover:opacity-100 group-hover:scale-105 transition-all duration-700 ease-out"
                   />
                 </div>
-                <p className="text-xs font-bold text-ochre uppercase tracking-widest mb-2">
-                  {article.kicker}
-                </p>
                 <h3 className="text-base font-bold tracking-tight text-teal mb-2 leading-snug group-hover:text-ochre transition-colors">
                   {article.title}
                 </h3>

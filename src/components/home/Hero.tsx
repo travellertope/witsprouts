@@ -25,16 +25,13 @@ export function Hero() {
       {/* Hero content */}
       <div className="relative z-10 pb-16 md:pb-24 pt-48">
         <Container>
-          <p className="text-[11px] font-bold tracking-[0.12em] uppercase text-ochre mb-6">
-            The Witsprouts Project
-          </p>
           <h1 className="text-[clamp(48px,7.5vw,106px)] leading-[0.93] font-bold tracking-tighter text-white max-w-[14ch]">
             Where Culture
             <br />
             Becomes{" "}
-            <span className="text-ochre">Power.</span>
+            <span className="text-ochre" style={{ textShadow: "0 2px 24px rgba(0,0,0,0.85)" }}>Power.</span>
           </h1>
-          <p className="mt-7 text-[16px] md:text-[18px] text-white/60 max-w-[480px] leading-relaxed font-light">
+          <p className="mt-7 text-[16px] md:text-[18px] text-white/82 max-w-[480px] leading-relaxed font-light">
             Building platforms, opportunities, and communities for
             Africa&apos;s creative generation.
           </p>

@@ -99,22 +99,13 @@ export default async function JournalArticle({
         <header className="bg-teal text-paper py-20 md:py-28">
           <Container size="prize">
             <div className="max-w-[760px]">
-              <div className="flex flex-wrap items-center gap-3 mb-6">
-                <span className="text-[11px] font-bold tracking-[0.09em] uppercase text-ochre">
-                  {article.kicker}
-                </span>
-                <span className="text-white/25 text-[11px]">·</span>
-                <span className="text-[11px] font-bold tracking-[0.09em] uppercase text-white/50">
-                  {article.discipline}
-                </span>
-              </div>
               <h1 className="text-[clamp(26px,4vw,50px)] font-bold leading-[1.1] tracking-tight">
                 {article.title}
               </h1>
-              <p className="mt-6 text-[16.5px] leading-relaxed text-white/70 max-w-[600px]">
+              <p className="mt-6 text-[16.5px] leading-relaxed text-white/82 max-w-[600px]">
                 {article.excerpt}
               </p>
-              <p className="mt-8 text-[12px] tracking-[0.06em] uppercase text-white/40">
+              <p className="mt-8 text-[12px] tracking-[0.06em] uppercase text-white/55">
                 The Witsprouts Project · {article.date}
               </p>
             </div>
@@ -142,9 +133,6 @@ export default async function JournalArticle({
                 </div>
                 <p className="font-bold text-[14px] leading-snug">{name}</p>
                 <p className="text-[12.5px] text-ink-soft mt-0.5">{role}</p>
-                <p className="text-[11px] font-bold tracking-[0.07em] uppercase text-ochre mt-2">
-                  {article.discipline}
-                </p>
                 <div className="mt-6 pt-5 border-t border-line space-y-2">
                   <Link
                     href="/prize/2026/shortlist"
@@ -180,9 +168,6 @@ export default async function JournalArticle({
                       <p className="font-bold text-[15px]">{name}</p>
                       <p className="text-[13px] text-ink-soft">{role}</p>
                     </div>
-                    <span className="ml-auto text-[11px] font-bold tracking-[0.07em] uppercase text-ochre">
-                      {article.discipline}
-                    </span>
                   </div>
                 </div>
 
@@ -201,10 +186,7 @@ export default async function JournalArticle({
                       key={i}
                       className={i > 0 ? "mt-12 pt-12 border-t border-line/60" : ""}
                     >
-                      <p className="text-[11px] font-bold tracking-[0.1em] uppercase text-ochre">
-                        {String(i + 1).padStart(2, "0")}
-                      </p>
-                      <h2 className="mt-1.5 text-[17px] font-bold text-teal leading-snug">
+                      <h2 className="text-[17px] font-bold text-teal leading-snug">
                         {item.q}
                       </h2>
                       <div className="mt-5 space-y-4">
@@ -229,9 +211,6 @@ export default async function JournalArticle({
           <Container size="prize">
             <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-6">
               <div>
-                <p className="text-[11px] font-bold tracking-[0.09em] uppercase text-ochre mb-2">
-                  Read Next · Shortlist Spotlight
-                </p>
                 <p className="font-bold text-[18px] text-teal leading-snug max-w-[480px]">
                   {nextArticle.title}
                 </p>
@@ -262,13 +241,10 @@ export default async function JournalArticle({
         {/* ── Back to shortlist ── */}
         <section className="bg-teal text-paper py-20 text-center">
           <Container size="prize">
-            <p className="text-[11px] font-bold tracking-[0.09em] uppercase text-ochre mb-4">
-              Witsprouts Storytelling Prize 2026
-            </p>
             <h2 className="font-bold text-[clamp(24px,3.2vw,38px)] leading-[1.12] tracking-tight max-w-[560px] mx-auto">
               Meet All Four Shortlisted Storytellers
             </h2>
-            <p className="mt-5 text-[15px] text-white/60 max-w-[420px] mx-auto">
+            <p className="mt-5 text-[15px] text-white/82 max-w-[420px] mx-auto">
               Read every Shortlist Spotlight, or return to the full shortlist page.
             </p>
             <div className="mt-8 flex gap-3 justify-center flex-wrap">

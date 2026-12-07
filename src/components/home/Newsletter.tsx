@@ -38,7 +38,7 @@ export function Newsletter() {
             <h2 className="font-bold text-[clamp(26px,3.2vw,36px)] leading-[1.12] tracking-tight">
               Stay Close To The Culture
             </h2>
-            <p className="mt-3.5 text-white/65 text-[14.5px] leading-relaxed max-w-[400px]">
+            <p className="mt-3.5 text-white/82 text-[14.5px] leading-relaxed max-w-[400px]">
               News from The Witsprouts Project — prize updates, programme
               announcements, and stories from across the community.
             </p>

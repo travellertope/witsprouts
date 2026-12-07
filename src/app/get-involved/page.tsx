@@ -6,6 +6,9 @@ import { PathwaysAndForm } from "@/components/get-involved/PathwaysAndForm";
 
 export const metadata: Metadata = {
   title: "Get Involved",
+  description:
+    "Support African storytelling. Partner with The Witsprouts Project, volunteer, sponsor the prize, or join our creative community.",
+  openGraph: { url: "https://witsprouts.org/get-involved" },
 };
 
 export default function GetInvolved() {

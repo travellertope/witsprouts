@@ -9,6 +9,9 @@ import { AceFramework } from "@/components/about/AceFramework";
 
 export const metadata: Metadata = {
   title: "About",
+  description:
+    "The Witsprouts Project is a cultural organisation building platforms, opportunities, and communities for Africa's creative generation.",
+  openGraph: { url: "https://witsprouts.org/about" },
 };
 
 export default function About() {

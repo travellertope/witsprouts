@@ -8,6 +8,9 @@ import { Programmes } from "@/components/what-we-do/Programmes";
 
 export const metadata: Metadata = {
   title: "What We Do",
+  description:
+    "From the Storytelling Prize to community residencies and media platforms — how The Witsprouts Project builds space for African creatives.",
+  openGraph: { url: "https://witsprouts.org/what-we-do" },
 };
 
 export default function WhatWeDo() {

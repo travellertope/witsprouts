@@ -4,23 +4,9 @@ import Link from "next/link";
 import { Nav } from "@/components/layout/Nav";
 import { Footer } from "@/components/layout/Footer";
 import { Container } from "@/components/ui/Container";
+import { getSiteArticles, getArticles } from "@/lib/content/articles";
 import { spotlights } from "@/lib/content/spotlights";
 import { longlist2026 } from "@/lib/content/longlist2026";
-
-// Swap for WP query once CMS is connected.
-// Each article maps to a /journal/[slug] page via generateStaticParams there.
-const articles = spotlights.map((s) => {
-  const nominee = longlist2026.find((n) => n.slug === s.finalistSlug);
-  return {
-    slug: s.slug,
-    kicker: s.kicker,
-    title: s.title,
-    excerpt: s.excerpt,
-    date: s.date,
-    discipline: s.discipline,
-    thumbnail: nominee?.photo ?? "",
-  };
-});
 
 export const metadata: Metadata = {
   title: "Journal — Witsprouts",
@@ -29,6 +15,10 @@ export const metadata: Metadata = {
 };
 
 export default function JournalIndex() {
+  const siteArticles = getSiteArticles();
+  const featured = siteArticles[0];
+  const rest = siteArticles.slice(1);
+
   return (
     <>
       <Nav
@@ -63,15 +53,15 @@ export default function JournalIndex() {
         <section className="py-20 md:py-28 bg-paper">
           <Container>
             {/* Featured first article */}
-            {articles[0] && (
+            {featured && (
               <Link
-                href={`/journal/${articles[0].slug}`}
+                href={featured.href}
                 className="group grid grid-cols-1 lg:grid-cols-2 gap-0 border border-line mb-10 overflow-hidden"
               >
                 <div className="relative aspect-[4/3] lg:aspect-auto overflow-hidden bg-mist">
                   <Image
-                    src={articles[0].thumbnail}
-                    alt={articles[0].title}
+                    src={featured.thumbnail}
+                    alt={featured.title}
                     fill
                     sizes="(min-width: 1024px) 50vw, 100vw"
                     className="object-cover object-top group-hover:scale-105 transition-transform duration-700 ease-out"
@@ -79,16 +69,16 @@ export default function JournalIndex() {
                 </div>
                 <div className="flex flex-col justify-center p-8 md:p-12 bg-paper">
                   <p className="text-[11px] font-bold tracking-[0.09em] uppercase text-ochre mb-3">
-                    {articles[0].kicker} · {articles[0].discipline}
+                    {featured.kicker}
                   </p>
                   <h2 className="text-[22px] md:text-[26px] font-bold leading-snug text-teal group-hover:text-ochre transition-colors">
-                    {articles[0].title}
+                    {featured.title}
                   </h2>
                   <p className="mt-4 text-[14.5px] leading-relaxed text-ink-soft">
-                    {articles[0].excerpt}
+                    {featured.excerpt}
                   </p>
                   <p className="mt-6 pt-5 border-t border-line text-[12px] text-ink-soft">
-                    {articles[0].date}
+                    {featured.date}
                   </p>
                 </div>
               </Link>
@@ -96,10 +86,10 @@ export default function JournalIndex() {
 
             {/* Remaining articles */}
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-              {articles.slice(1).map((article) => (
+              {rest.map((article) => (
                 <Link
                   key={article.slug}
-                  href={`/journal/${article.slug}`}
+                  href={article.href}
                   className="group border border-line flex flex-col overflow-hidden"
                 >
                   <div className="relative aspect-[4/3] overflow-hidden bg-mist">
@@ -113,7 +103,7 @@ export default function JournalIndex() {
                   </div>
                   <div className="flex flex-col flex-1 p-6">
                     <p className="text-[11px] font-bold tracking-[0.09em] uppercase text-ochre mb-2">
-                      {article.kicker} · {article.discipline}
+                      {article.kicker}
                     </p>
                     <h2 className="text-[17px] font-bold leading-snug text-teal group-hover:text-ochre transition-colors flex-1">
                       {article.title}

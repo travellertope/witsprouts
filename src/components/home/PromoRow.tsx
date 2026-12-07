@@ -17,11 +17,12 @@ export function PromoRow() {
         className="group relative overflow-hidden text-paper p-10 min-h-[280px] flex flex-col justify-between"
       >
         <Image
-          src="/images/prize-2025/spotlight-performance.jpg"
+          src="/images/home/guitar-stage.jpg"
           alt="Rachel Ajisafe, 2025 Storytelling Prize winner"
           fill
           sizes="(min-width: 768px) 40vw, 100vw"
           className="object-cover transition-transform duration-500 group-hover:scale-105"
+          style={{ objectPosition: "center 30%" }}
         />
         <div className="absolute inset-0 bg-black/55" />
         <div className="absolute inset-0 hero-scrim-bottom" />

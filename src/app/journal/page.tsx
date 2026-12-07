@@ -34,8 +34,18 @@ export default function JournalIndex() {
 
       <main className="flex-1">
         {/* ── Header ── */}
-        <header className="bg-teal text-paper py-20 md:py-24">
-          <Container>
+        <header className="relative text-paper py-24 md:py-32 overflow-hidden">
+          <Image
+            src="/images/home/journal-book.jpg"
+            alt=""
+            fill
+            priority
+            sizes="100vw"
+            className="object-cover"
+            style={{ objectPosition: "center 40%" }}
+          />
+          <div className="absolute inset-0 bg-teal/85" />
+          <Container className="relative z-10">
             <p className="text-[11px] font-bold tracking-[0.09em] uppercase text-ochre mb-4">
               Witsprouts Journal
             </p>

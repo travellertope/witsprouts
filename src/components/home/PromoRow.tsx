@@ -1,5 +1,5 @@
-import Image from "next/image";
 import Link from "next/link";
+import { Container } from "@/components/ui/Container";
 
 function ArrowIcon() {
   return (
@@ -11,52 +11,38 @@ function ArrowIcon() {
 
 export function PromoRow() {
   return (
-    <div className="grid grid-cols-1 md:grid-cols-[1fr_1.4fr] gap-px bg-line">
-      <Link
-        href="/prize/2025/shortlist"
-        className="group relative overflow-hidden text-paper p-10 min-h-[280px] flex flex-col justify-between"
-      >
-        <Image
-          src="/images/home/guitar-stage.jpg"
-          alt="Rachel Ajisafe, 2025 Storytelling Prize winner"
-          fill
-          sizes="(min-width: 768px) 40vw, 100vw"
-          className="object-cover transition-transform duration-500 group-hover:scale-105"
-          style={{ objectPosition: "center 30%" }}
-        />
-        <div className="absolute inset-0 bg-black/55" />
-        <div className="absolute inset-0 hero-scrim-bottom" />
-        <div className=”relative”>
-          <h3 className=”text-2xl font-bold max-w-[420px]”>
-            Rachel Ajisafe — “Haunting Song of Promises”
-          </h3>
+    <section className="bg-paper py-14 md:py-20">
+      <Container>
+        <div className="grid grid-cols-1 md:grid-cols-[1fr_1.4fr] gap-5">
+
+          {/* 2025 Winner — teal */}
+          <Link
+            href="/prize/2025/shortlist"
+            className="group bg-teal text-paper p-10 min-h-[260px] flex flex-col justify-between hover:opacity-95 transition-opacity"
+          >
+            <h3 className="text-2xl font-bold max-w-[320px] leading-snug">
+              Rachel Ajisafe &mdash; {"“"}Haunting Song of Promises{"”"}
+            </h3>
+            <span className="mt-8 text-[13px] tracking-[0.02em] font-semibold flex items-center gap-2 text-white/75 group-hover:text-white transition-colors">
+              See Her Story <ArrowIcon />
+            </span>
+          </Link>
+
+          {/* 2026 Shortlist — ochre */}
+          <Link
+            href="/prize/2026/shortlist"
+            className="group bg-ochre text-paper p-10 min-h-[260px] flex flex-col justify-between hover:opacity-95 transition-opacity"
+          >
+            <h3 className="text-2xl font-bold max-w-[420px] leading-snug">
+              Four storytellers shortlisted for the 2nd Witsprouts Storytelling Prize.
+            </h3>
+            <span className="mt-8 text-[13px] tracking-[0.02em] font-semibold flex items-center gap-2 text-white/75 group-hover:text-white transition-colors">
+              Meet the Shortlisted Storytellers <ArrowIcon />
+            </span>
+          </Link>
+
         </div>
-        <span className="relative mt-5 text-[13px] tracking-[0.02em] font-semibold flex items-center gap-2">
-          See Her Story <ArrowIcon />
-        </span>
-      </Link>
-      <Link
-        href="/prize/2026/shortlist"
-        className="group relative overflow-hidden text-paper p-10 min-h-[280px] flex flex-col justify-between"
-      >
-        <Image
-          src="/images/prize/hero-prize.jpg"
-          alt="The 2026 Witsprouts Storytelling Prize Shortlist"
-          fill
-          sizes="(min-width: 768px) 60vw, 100vw"
-          className="object-cover transition-transform duration-500 group-hover:scale-105"
-        />
-        <div className="absolute inset-0 bg-black/55" />
-        <div className="absolute inset-0 hero-scrim-bottom" />
-        <div className="relative">
-          <h3 className="text-2xl font-bold max-w-[420px]">
-            Four storytellers shortlisted for the 2nd Witsprouts Storytelling Prize.
-          </h3>
-        </div>
-        <span className="relative mt-5 text-[13px] tracking-[0.02em] font-semibold flex items-center gap-2">
-          Meet the Shortlisted Storytellers <ArrowIcon />
-        </span>
-      </Link>
-    </div>
+      </Container>
+    </section>
   );
 }

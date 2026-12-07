@@ -15,7 +15,7 @@ export function Logo({
   variant?: "blue" | "white";
   className?: string;
 }) {
-  const height = size === "prize" ? 34 : 40;
+  const height = size === "prize" ? 44 : 52;
   const width = Math.round(height * ASPECT);
   // "blue"  → full "The Witsprouts Project" mark (for light/white backgrounds)
   // "white" → ochre WITSPROUTS wordmark (for dark/teal backgrounds)

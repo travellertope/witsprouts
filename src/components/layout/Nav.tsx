@@ -25,7 +25,7 @@ export function Nav({
 }) {
   const [open, setOpen] = useState(false);
 
-  const nav = (
+  const navBar = (
     <Container size={size}>
       <nav
         className={`flex items-center justify-between py-3.5 gap-4 ${
@@ -90,53 +90,61 @@ export function Nav({
           </button>
         </div>
       </nav>
-
-      {open && (
-        <div
-          className={`md:hidden border-b py-3 flex flex-col gap-1 ${
-            overlay
-              ? "border-white/20 bg-teal/95 backdrop-blur-sm px-0"
-              : "border-line bg-white"
-          }`}
-        >
-          {links.map((link) => (
-            <Link
-              key={link.href}
-              href={link.href}
-              onClick={() => setOpen(false)}
-              className={`py-2.5 text-[15px] font-medium ${
-                overlay
-                  ? link.current
-                    ? "text-ochre"
-                    : "text-white/85"
-                  : link.current
-                  ? "text-ochre"
-                  : ""
-              }`}
-            >
-              {link.label}
-            </Link>
-          ))}
-          <Button
-            href={ctaHref}
-            variant={overlay ? "white" : "solid"}
-            className="sm:hidden mt-3 justify-center"
-            onClick={() => setOpen(false)}
-          >
-            {ctaLabel}
-          </Button>
-        </div>
-      )}
     </Container>
+  );
+
+  const dropdown = open && (
+    <div
+      className={`md:hidden border-b py-3 flex flex-col gap-1 ${
+        overlay
+          ? "border-white/20 bg-teal/95 backdrop-blur-sm"
+          : "border-line bg-white"
+      }`}
+    >
+      <Container size={size}>
+        {links.map((link) => (
+          <Link
+            key={link.href}
+            href={link.href}
+            onClick={() => setOpen(false)}
+            className={`block py-2.5 text-[15px] font-medium ${
+              overlay
+                ? link.current
+                  ? "text-ochre"
+                  : "text-white/85"
+                : link.current
+                ? "text-ochre"
+                : ""
+            }`}
+          >
+            {link.label}
+          </Link>
+        ))}
+        <Button
+          href={ctaHref}
+          variant={overlay ? "white" : "solid"}
+          className="sm:hidden mt-3 justify-center"
+          onClick={() => setOpen(false)}
+        >
+          {ctaLabel}
+        </Button>
+      </Container>
+    </div>
   );
 
   if (overlay) {
     return (
       <div className="absolute top-0 left-0 right-0 z-50">
-        {nav}
+        {navBar}
+        {dropdown}
       </div>
     );
   }
 
-  return nav;
+  return (
+    <>
+      {navBar}
+      {dropdown}
+    </>
+  );
 }

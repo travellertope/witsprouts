@@ -269,7 +269,6 @@ export const spotlights: SpotlightArticle[] = [
       { src: "/images/prize-2026/spotlights/nengi-adoki/most-toasted-girl-s2-poster.jpg", title: "The Most Toasted Girl, Season 2" },
       { src: "/images/prize-2026/spotlights/nengi-adoki/blocked-poster.jpg", title: "BLØCKED — A Nigerian/Kenyan Co-Production" },
       { src: "/images/prize-2026/spotlights/nengi-adoki/juju-stories-still.jpg", title: "JUJU STORIES, 74th Locarno Film Festival" },
-      { src: "/images/prize-2026/spotlights/nengi-adoki/ai-africa-wants-workshop.jpg", title: "From AI Fear to Fluency II, The AI Africa Wants" },
     ],
     intro: "For Nengi Adoki, storytelling has never been confined to a single medium. From choreographing sold-out university stage shows in Port Harcourt and starring in Locarno-winning cinema to crowdfunding Nigeria's first web series, <em>The Most Toasted Girl</em>, and building <em>The AI Africa Wants</em>, her work sits at the meeting point of performance, honest lived experience, and African technological agency. Here, she reflects on validating creative ideas through truth, honouring her father's legacy, and why refusing to choose between her passions was the right decision.",
     qa: [

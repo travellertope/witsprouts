@@ -96,7 +96,7 @@ export function Nav({
           className={`md:hidden border-b py-3 flex flex-col gap-1 ${
             overlay
               ? "border-white/20 bg-teal/95 backdrop-blur-sm px-0"
-              : "border-line"
+              : "border-line bg-white"
           }`}
         >
           {links.map((link) => (

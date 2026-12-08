@@ -264,6 +264,13 @@ export const spotlights: SpotlightArticle[] = [
     excerpt: "Actor, writer, producer, and technologist Nengi Adoki discusses crowdfunding Nigeria's first web series, building The AI Africa Wants, and why refusing to choose between her passions was the right decision.",
     discipline: "Film, Theatre & Digital Storytelling",
     date: "7 December 2026",
+    editorialPhoto: "/images/prize-2026/spotlights/nengi-adoki/most-toasted-girl-onset.jpg",
+    artworks: [
+      { src: "/images/prize-2026/spotlights/nengi-adoki/most-toasted-girl-s2-poster.jpg", title: "The Most Toasted Girl, Season 2" },
+      { src: "/images/prize-2026/spotlights/nengi-adoki/blocked-poster.jpg", title: "BLØCKED — A Nigerian/Kenyan Co-Production" },
+      { src: "/images/prize-2026/spotlights/nengi-adoki/juju-stories-still.jpg", title: "JUJU STORIES, 74th Locarno Film Festival" },
+      { src: "/images/prize-2026/spotlights/nengi-adoki/ai-africa-wants-workshop.jpg", title: "From AI Fear to Fluency II, The AI Africa Wants" },
+    ],
     intro: "For Nengi Adoki, storytelling has never been confined to a single medium. From choreographing sold-out university stage shows in Port Harcourt and starring in Locarno-winning cinema to crowdfunding Nigeria's first web series, <em>The Most Toasted Girl</em>, and building <em>The AI Africa Wants</em>, her work sits at the meeting point of performance, honest lived experience, and African technological agency. Here, she reflects on validating creative ideas through truth, honouring her father's legacy, and why refusing to choose between her passions was the right decision.",
     qa: [
       {
@@ -280,7 +287,8 @@ export const spotlights: SpotlightArticle[] = [
         a: [
           "I'd describe my work as a reflective, nuanced portrait of a Nigerian woman coming of age while reaching for greatness in the world. My work champions, protects and celebrates women, especially African women, and by extension African people.",
           "You can see that in <em>The Most Toasted Girl</em>, the web series I created, wrote, produced and starred in, and in <em>BLØCKED</em>, the Kenyan-Nigerian vertical drama I co-wrote and co-produced. As an actor, it shapes the roles I take on, from <em>JUJU STORIES</em> to <em>The Men's Club</em>.",
-          "On the technology side, my work explores what it means to be African and thriving in a global context: what representation looks and feels like, and how we build connections that prioritise the success of people of African descent. That is the heart of <em>The AI Africa Wants</em>. Across everything, I tell stories and build platforms that project African greatness.",
+          "On the technology side, my work explores what it means to be African and building in a world where most of the tools are made elsewhere: what representation looks and feels like, and how we build connections that prioritise the success of people of African descent. That is the heart of <em>The AI Africa Wants</em>. Across everything, I tell stories and build platforms that project African greatness.",
+          "It is also funny, because humour is how so many of us get through life in Lagos, and it is how audiences let the harder truths in.",
         ],
       },
       {
@@ -288,6 +296,8 @@ export const spotlights: SpotlightArticle[] = [
         a: [
           "I've created work for many platforms: the stage, the screen, podcasts and live conversations. Most of it starts with, and is shaped by, lived experience.",
           "<em>The Most Toasted Girl</em>, for instance, was born out of my own life in Lagos as a young, single woman trying to make it there, having been born in Port Harcourt. I also paid attention to the stories other women shared with me along the way, and each episode drew on their experiences as well as mine.",
+          "Day to day, my process starts with journaling. Every morning I write two to three pages of everything on my mind, without pressure. Once I have some white space in my head, I can start to see what I want to make.",
+          "Then I decide what form the story needs, and the form shapes the writing. The Most Toasted Girl began as episodes of three to five minutes, so every scene had to land quickly. In Season 2, I used familiar Nollywood conventions, like the “one chance” scam and the “Nollybabes” archetype, as storytelling devices, putting older Nollywood in conversation with today’s. On BLØCKED, the actors performed to each other over video calls between Kenya and Nigeria, and we wrote that constraint into the story until it became the show’s visual language. Once I know the form, I write a first draft without judgement and fine-tune as I go. When it feels close to ready, I bring in editors and people I trust.",
           "<em>The AI Africa Wants</em>, a live conversation series now being developed into a podcast, grew out of the digital divide I saw while working in tech, training software developers. So many digital solutions were created elsewhere and positioned Africans as consumers rather than builders. They often weren't native to African environments and didn't consider what access and problem solving look like from an African perspective. <em>The AI Africa Wants</em> encourages Africans to think and build together in ways that are native to us.",
           "As an actor, I'm drawn to the same thing: stories that centre the African female perspective.",
         ],
@@ -337,20 +347,20 @@ export const spotlights: SpotlightArticle[] = [
         a: [
           "My work has been noticed at every stage I've shared it, starting in secondary school, where I used dance to connect. I started a cheerleading group at my school, then joined other dance troupes. Later I created multiple stage shows, and then went on to study performing arts, where my work grew to include every form of expression. That is where I finally understood myself as a multidisciplinary artist and embraced it.",
           "When <em>JUJU STORIES</em>, the anthology film I acted in, screened in the Main Competition at the 74th Locarno Film Festival and went on to win the Boccalino d'Oro for Best Film, I was ecstatic. <em>The Most Toasted Girl</em> brought a different kind of attention: an audience who crowdfunded it, more than 20,000 YouTube subscribers and a Best Web Series nomination at the 2023 Dakar Series Festival.",
-          "My main strategy has been to make sure each piece of work is better than the last one I put out. That way, I'm only competing against my own greatness.",
+          "My main strategy has been to make sure each piece of work is better than the last one I put out. That way, the only person I'm competing with is the last version of me.",
         ],
       },
       {
         q: "Beyond finances, what have been your biggest challenges as a creative, and how did you navigate them?",
         a: [
           "My biggest challenge as a creative is making sure I never stop creating, whether I feel like it or not. Whether the finances exist or not. Whether people are watching or not. Whether I think I have something to say or not. Whether Nigeria is working or not.",
-          "The way I navigate it is simple, though not easy. I do something small each day to keep the work moving. Just keep creating.",
+          "I navigate it by treating creating as a practice, not a mood. I keep showing up, even when no one is watching. Just keep creating.",
         ],
       },
       {
         q: "What conversations do you hope your work sparks?",
         a: [
-          "I want people to know that even when things feel quiet, there's always a small step they can take, and that their best work is still to come. I want people to be inspired to remove the boxes in their own lives, to create outside them or inside them, and watch the magic happen.",
+          "I want people to know that even when things feel quiet, there's always a small step they can take, and that their best work is still to come. I want people to be inspired to remove the boxes in their own lives, to create outside them or inside them, and see what becomes possible.",
           "I also want people to appreciate art and technology, and the fact that they can coexist in real time.",
         ],
       },
@@ -358,7 +368,8 @@ export const spotlights: SpotlightArticle[] = [
         q: "What role should storytelling and the arts play in challenging social misconceptions in African societies?",
         a: [
           "I think storytelling in African contexts needs to centre African experiences in ways that honour every kind of African who exists. When every kind of African gets to see themselves told truthfully, it becomes much harder to hold narrow ideas about who we are or who belongs.",
-          "To do that, storytellers in Africa have to ignore outside voices trying to dictate who we should be. We need to let go of anything that isn't authentic to our unique experiences and focus on who we are, unapologetically.",
+          "The misconception I push against most is that creativity isn’t a responsible career. My father lived with that belief and chose comfort over his art. His choice was understandable. Creativity existed in his time, but with far less structure and support than it has now. Even today, Nollywood still needs more structure. Things are simply relatively better. Every project I build, from a crowdfunded web series to a community of people learning about AI together, is my way of showing that a creative life can be a responsible one, and of helping build the structure it still needs.",
+          "To honour every kind of African, storytellers in Africa have to ignore outside voices trying to dictate who we should be. We need to let go of anything that isn't authentic to our unique experiences and focus on who we are, unapologetically.",
           "At a higher level, this means creating our own channels for how we distribute our stories, whether films, books or podcasts, and guarding them jealously. Crowdfunding and distributing <em>The Most Toasted Girl</em> on our own terms taught me how much power there is in owning the route to your audience.",
         ],
       },
@@ -366,13 +377,13 @@ export const spotlights: SpotlightArticle[] = [
         q: "What does being shortlisted for this Prize mean to you?",
         a: [
           "It means I get to keep creating, and keep inspiring others to do the same.",
-          "It also feels like recognition of the whole of what I do. I've spent my life refusing to choose between performing, writing, producing and building in technology. My father made a choice so that I wouldn't have to. Being shortlisted for a storytelling prize, for all of it together, tells me that refusing to choose was the right decision.",
+          "It also feels like recognition of the whole of what I do. I've spent my life refusing to choose between performing, writing, producing and building in technology. Being shortlisted for a storytelling prize, for all of it together, tells me that refusing to choose was the right decision.",
         ],
       },
       {
         q: "What are you working on next, and what are you most excited about for the future?",
         a: [
-          "I'm currently working on a live version of <em>The Most Toasted Girl</em> for February: an interactive play where audiences can meet her in person. I'm really excited that its earnings could fund a third season of the show.",
+          "I'm currently working on a live version of <em>The Most Toasted Girl</em> for February in Lagos: an interactive play where audiences can meet her in person. I'm producing it and performing in it. I'm really excited that its earnings could fund a third season of the show. Further ahead, I'd like to step into directing, starting with a short film of my own.",
           "I'm also building out <em>The AI Africa Wants</em> into a resource where any African thinking about building in a technologically advanced world can quickly find everything they need to thrive in today's digital world.",
         ],
       },

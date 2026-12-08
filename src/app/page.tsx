@@ -24,21 +24,17 @@ export const metadata: Metadata = {
 export default function Home() {
   return (
     <>
-      {/* Hero with overlaid nav */}
-      <div className="relative">
-        <Nav
-          overlay
-          links={[
-            { label: "About", href: "/about" },
-            { label: "What We Do", href: "/what-we-do" },
-            { label: "Get Involved", href: "/get-involved" },
-            { label: "Contact", href: "/contact" },
-          ]}
-          ctaLabel="Storytelling Prize"
-          ctaHref="/prize/2026"
-        />
-        <Hero />
-      </div>
+      <Nav
+        links={[
+          { label: "About", href: "/about" },
+          { label: "What We Do", href: "/what-we-do" },
+          { label: "Get Involved", href: "/get-involved" },
+          { label: "Contact", href: "/contact" },
+        ]}
+        ctaLabel="Storytelling Prize"
+        ctaHref="/prize/2026"
+      />
+      <Hero />
 
       <main className="flex-1">
         <PromoRow />

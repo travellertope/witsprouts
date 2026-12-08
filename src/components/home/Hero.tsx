@@ -4,7 +4,7 @@ import { Container } from "@/components/ui/Container";
 
 export function Hero() {
   return (
-    <header className="relative min-h-screen flex flex-col justify-end overflow-hidden">
+    <header className="relative min-h-[67vh] flex flex-col justify-end overflow-hidden">
       {/* Background image */}
       <Image
         src="/images/home/hero-bg.jpg"
@@ -16,14 +16,11 @@ export function Hero() {
         style={{ objectPosition: "center 40%" }}
       />
 
-      {/* Top scrim — for nav readability */}
-      <div className="absolute inset-0 bg-gradient-to-b from-black/60 via-black/5 to-transparent pointer-events-none" />
-
       {/* Bottom scrim — for text readability */}
       <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent pointer-events-none" />
 
       {/* Hero content */}
-      <div className="relative z-10 pb-20 md:pb-28 pt-48 text-center">
+      <div className="relative z-10 pb-16 md:pb-20 text-center">
         <Container>
           <h1 className="text-[clamp(38px,5.5vw,80px)] leading-[0.95] font-bold tracking-tighter text-white mx-auto">
             Where Culture

@@ -4,7 +4,7 @@ import { Container } from "@/components/ui/Container";
 
 export function Hero() {
   return (
-    <header className="relative min-h-[67vh] flex flex-col justify-end overflow-hidden">
+    <header className="relative min-h-[67vh] flex flex-col justify-center overflow-hidden">
       {/* Background image */}
       <Image
         src="/images/home/hero-bg.jpg"
@@ -16,11 +16,11 @@ export function Hero() {
         style={{ objectPosition: "center 40%" }}
       />
 
-      {/* Bottom scrim — for text readability */}
-      <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent pointer-events-none" />
+      {/* Uniform overlay */}
+      <div className="absolute inset-0 bg-black/50 pointer-events-none" />
 
       {/* Hero content */}
-      <div className="relative z-10 pb-16 md:pb-20 text-center">
+      <div className="relative z-10 py-16 md:py-20 text-center">
         <Container>
           <h1 className="text-[clamp(38px,5.5vw,80px)] leading-[0.95] font-bold tracking-tighter text-white mx-auto">
             Where Culture
@@ -48,12 +48,7 @@ export function Hero() {
         </Container>
       </div>
 
-      {/* Scroll indicator */}
-      <div className="relative z-10 pb-8 flex justify-center">
-        <div className="flex flex-col items-center gap-1.5 opacity-40">
-          <div className="w-px h-10 bg-white animate-[pulse_2s_ease-in-out_infinite]" />
-        </div>
-      </div>
+
     </header>
   );
 }

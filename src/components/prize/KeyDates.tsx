@@ -68,13 +68,12 @@ export function KeyDates() {
                     </div>
                     {/* Date */}
                     <div className="text-[13px] text-ink-soft mt-1">{item.date}</div>
-                    {/* Longlist link */}
                     {item.href && (
                       <Link
                         href={item.href}
                         className="inline-flex items-center gap-1 mt-2.5 text-[12px] font-bold tracking-[0.02em] text-ochre hover:underline"
                       >
-                        View Longlist →
+                        View {item.title.replace(" Announced", "")} →
                       </Link>
                     )}
                   </div>

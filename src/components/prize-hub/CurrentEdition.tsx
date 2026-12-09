@@ -17,7 +17,7 @@ export function CurrentEdition() {
         <div className="bg-teal text-paper p-9 md:p-14 grid grid-cols-1 md:grid-cols-[1.2fr_1fr] gap-12 items-center">
           <div>
             <div className="inline-flex items-center gap-2 text-xs tracking-[0.08em] uppercase font-bold text-ochre">
-              2nd Edition · Nominations Closed
+              2nd Edition · Shortlist Live
             </div>
             <h3 className="text-[clamp(24px,3vw,34px)] font-bold mt-3.5">
               The Witsprouts Storytelling Prize 2026
@@ -35,18 +35,18 @@ export function CurrentEdition() {
                 </div>
               </div>
               <div>
-                <div className="text-xl font-bold text-ochre">Sep 30</div>
+                <div className="text-xl font-bold text-ochre">Nov 30</div>
                 <div className="text-[11px] text-white/50 uppercase tracking-[0.04em] mt-0.5">
-                  Nominations Closed
+                  Shortlist Announced
                 </div>
               </div>
             </div>
             <div className="flex gap-3.5 mt-7 flex-wrap">
-              <Button href="/prize/2026" variant="blue">
-                Visit the 2026 Edition →
+              <Button href="/prize/2026/shortlist" variant="blue">
+                View the Shortlist →
               </Button>
-              <Button href="mailto:prize@witsprouts.org" variant="white">
-                Questions? Email Us
+              <Button href="/prize/2026" variant="white">
+                Full 2026 Edition
               </Button>
             </div>
           </div>

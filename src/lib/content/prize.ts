@@ -28,8 +28,8 @@ export type TimelineItem = {
 export const timeline: TimelineItem[] = [
   { tag: "Closed", title: "Nominations Open", date: "August 10, 2026" },
   { tag: "Closed", title: "Nominations Close", date: "September 30, 2026" },
-  { tag: "Live Now", title: "Longlist Announced", date: "November 6, 2026", active: true, href: "/prize/2026/longlist" },
-  { tag: "Upcoming", title: "Shortlist Announced", date: "November 27, 2026" },
+  { tag: "Closed", title: "Longlist Announced", date: "November 6, 2026", href: "/prize/2026/longlist" },
+  { tag: "Announced", title: "Shortlist Announced", date: "November 30, 2026", active: true, href: "/prize/2026/shortlist" },
   { tag: "Upcoming", title: "Winner Announced", date: "December 14, 2026" },
 ];
 

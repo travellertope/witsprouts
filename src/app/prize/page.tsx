@@ -40,10 +40,10 @@ export default function PrizeHub() {
         <Archive />
         <FinalCta
           size="prize"
-          title="Nominations Have Closed"
-          description="Thank you to everyone who submitted a nomination for the 2026 edition. The shortlist will be announced in due course."
-          primaryLabel="View the 2026 Edition →"
-          primaryHref="/prize/2026"
+          title="The 2026 Shortlist Is Live"
+          description="Four storytellers have been shortlisted for the 2026 Witsprouts Storytelling Prize. The winner will be announced on 14 December 2026."
+          primaryLabel="View the Shortlist →"
+          primaryHref="/prize/2026/shortlist"
           secondaryLabel="Questions? Email Us"
           secondaryHref="mailto:prize@witsprouts.org"
         />

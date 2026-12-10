@@ -261,7 +261,7 @@ export const spotlights: SpotlightArticle[] = [
     finalistSlug: "nengi-adoki",
     title: "Nengi Adoki on Refusing to Choose Between Stage, Screen, and Tech",
     kicker: "Shortlist Spotlight",
-    excerpt: "Actor, writer, producer, and technologist Nengi Adoki discusses crowdfunding Nigeria's first web series, building The AI Africa Wants, and why refusing to choose between her passions was the right decision.",
+    excerpt: "Actor, writer, producer, and technologist Nengi Adoki discusses crowdfunding Nigeria's first crowdfunded web series, building The AI Africa Wants, and why refusing to choose between her passions was the right decision.",
     discipline: "Film, Theatre & Digital Storytelling",
     date: "7 December 2026",
     editorialPhoto: "/images/prize-2026/spotlights/nengi-adoki/most-toasted-girl-onset.jpg",
@@ -270,7 +270,7 @@ export const spotlights: SpotlightArticle[] = [
       { src: "/images/prize-2026/spotlights/nengi-adoki/blocked-poster.jpg", title: "BLØCKED — A Nigerian/Kenyan Co-Production" },
       { src: "/images/prize-2026/spotlights/nengi-adoki/juju-stories-still.jpg", title: "JUJU STORIES, 74th Locarno Film Festival" },
     ],
-    intro: "For Nengi Adoki, storytelling has never been confined to a single medium. From choreographing sold-out university stage shows in Port Harcourt and starring in Locarno-winning cinema to crowdfunding Nigeria's first web series, <em>The Most Toasted Girl</em>, and building <em>The AI Africa Wants</em>, her work sits at the meeting point of performance, honest lived experience, and African technological agency. Here, she reflects on validating creative ideas through truth, honouring her father's legacy, and why refusing to choose between her passions was the right decision.",
+    intro: "For Nengi Adoki, storytelling has never been confined to a single medium. From choreographing sold-out university stage shows in Port Harcourt and starring in Locarno-winning cinema to crowdfunding Nigeria's first crowdfunded web series, <em>The Most Toasted Girl</em>, and building <em>The AI Africa Wants</em>, her work sits at the meeting point of performance, honest lived experience, and African technological agency. Here, she reflects on validating creative ideas through truth, honouring her father's legacy, and why refusing to choose between her passions was the right decision.",
     qa: [
       {
         q: "When did you first realise you wanted to tell stories through your art, and what sparked your interest?",
@@ -305,7 +305,7 @@ export const spotlights: SpotlightArticle[] = [
         q: "How have your style, delivery or process evolved over time?",
         a: [
           "These days, it matters to me that the problems I'm trying to solve as a creator, technologist and performer actually exist. I try not to invent solutions that ignore what came before them. A lot of my work is data-informed, because I believe problems are better solved when their solutions are accurate, not just imagined.",
-          "When I created <em>The Most Toasted Girl</em>, I had the idea for ten 30-minute episodes. Instead, I validated it first with episodes of three to five minutes. We released the first three, and in the fourth I told the audience we had run out of money to make more, and that we would continue if they wanted to see it. They did. We crowdfunded the rest on Indiegogo and became the first web series in Nigeria to do so successfully.",
+          "When I created <em>The Most Toasted Girl</em>, I had the idea for ten 30-minute episodes. Instead, I validated it first with episodes of three to five minutes. We released the first three, and in the fourth I told the audience we had run out of money to make more, and that we would continue if they wanted to see it. They did. We crowdfunded the rest on Indiegogo and became the first web series in Nigeria to be crowdfunded successfully.",
           "There's something refreshing about approaching the work honestly and prioritising truth, both the data and where you actually are. It helps me as an actor too. When a performance is dishonest about what it's portraying, the audience feels it, and the character becomes hard to watch.",
           "The same approach shaped <em>The AI Africa Wants</em>. We started as a platform to discuss big ideas about AI and technology in Africa. Our surveys showed that people cared about those ideas, but they also wanted real, accessible ways to use AI productively. So we added live workshops.",
           "Authenticity, data and honesty. That is how my process has evolved.",

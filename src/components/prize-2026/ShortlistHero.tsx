@@ -24,8 +24,8 @@ export function ShortlistHero() {
           The 2026 Shortlist
         </h1>
         <p className="text-white/85 mt-4 text-base leading-relaxed max-w-[520px]">
-          Four storytellers shortlisted for the 2nd edition of the Witsprouts
-          Storytelling Prize.
+          In conversation with the four storytellers shortlisted for the 2nd
+          edition of the Witsprouts Storytelling Prize.
         </p>
       </Container>
     </header>
